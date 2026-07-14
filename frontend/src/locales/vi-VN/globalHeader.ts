@@ -1,0 +1,17 @@
+export default {
+  'component.globalHeader.search': 'Tìm kiếm',
+  'component.globalHeader.search.example1': 'Search example 1',
+  'component.globalHeader.search.example2': 'Search example 2',
+  'component.globalHeader.search.example3': 'Search example 3',
+  'component.globalHeader.help': 'Help',
+  'component.globalHeader.notification': 'Thông báo',
+  'component.globalHeader.notification.empty': 'Bạn đã xem tất cả thông báo.',
+  'component.globalHeader.message': 'Tin nhắn',
+  'component.globalHeader.message.empty': 'Bạn đã xem tất cả tin nhắn.',
+  'component.globalHeader.event': 'Sự kiện',
+  'component.globalHeader.event.empty': 'You have viewed all events.',
+  'component.noticeIcon.clear': 'Xóa sạch',
+  'component.noticeIcon.cleared': 'Đã xóa sạch',
+  'component.noticeIcon.empty': 'Không có thông báo',
+  'component.noticeIcon.view-more': 'Xem thêm',
+};

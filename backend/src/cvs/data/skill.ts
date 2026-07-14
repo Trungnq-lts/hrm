@@ -1,0 +1,26 @@
+import { SkillEntity } from '@/entities/skill.entity';
+
+export const skills: SkillEntity[] = [
+  { name: 'PHP', code: 'PHP', job: 'Developer' },
+  { name: 'Java', code: 'Java', job: 'Developer' },
+  { name: '.NET', code: '.NET', job: 'Developer' },
+  { name: 'NodeJs', code: 'NodeJs', job: 'Developer' },
+  { name: 'PM', code: 'PM', job: 'Developer' },
+  { name: 'PO', code: 'PO', job: 'Developer' },
+  { name: 'TechLead', code: 'TechLead', job: 'Developer' },
+  { name: 'PHP Laravel', code: 'PHP Laravel', job: 'Developer' },
+  { name: 'C#', code: 'C#', job: 'Developer' },
+  { name: 'SEO', code: 'SEO', job: 'Developer' },
+  { name: 'JavaScript', code: 'JavaScript', job: 'Developer' },
+  { name: 'CSS', code: 'CSS', job: 'Developer' },
+  { name: 'HTML', code: 'HTML', job: 'Developer' },
+  { name: 'CI/CD', code: 'CI/CD', job: 'Developer' },
+  { name: 'ReactJS', code: 'ReactJS', job: 'Developer' },
+  { name: 'BA', code: 'BA', job: 'Developer' },
+  { name: 'Winform', code: 'Winform', job: 'Developer' },
+  { name: 'VueJS', code: 'VueJS', job: 'Developer' },
+  { name: 'WordPress', code: 'WordPress', job: 'Developer' },
+  { name: 'Auto Test', code: 'Auto Test', job: 'Tester' },
+  { name: 'Manual Test', code: 'Manual Test', job: 'Tester' },
+  { name: 'Digital Marketing', code: 'Digital Marketing', job: 'Marketing' },
+]

@@ -1,0 +1,74 @@
+
+.dot{
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  text-align: center;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+.weekend{
+  background: rgb(255, 255, 255);
+}
+.allocation{
+  background: #52c41a;
+}
+.unAllocation{
+  background: #f5222d;
+}
+
+.rowAllocation {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.itemAllocation {
+  display: flex;
+  flex-direction: column;
+  margin-left: 8px;
+}
+.days{
+  width:30px;
+}
+.dayAllocation {
+  text-align: center;
+}
+.valueAllocation {
+  margin-top: 5px;
+}
+.userTitle{
+  font-size: 23px;
+  font-weight: 700;
+}
+.projectTitle {
+  font-size: 14px;
+}
+
+.memberTitle {
+  padding: 0 10px;
+}
+
+.rowProjectAllocation{
+  padding: 0 10px;
+}
+
+.modalContent {
+  margin: 1% 0 1% 10%;
+}
+
+.button {
+  margin: 0 10px;
+}
+
+@media screen and (max-width: 1440px) {
+      .itemAllocation {
+        display: flex;
+        flex-direction: column;
+        margin-left: 6px;
+      }
+      .days{
+        width: 30px;
+        font-size: 14px;
+      }
+}

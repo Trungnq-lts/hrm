@@ -1,0 +1,4 @@
+export enum HolidayType {
+  COMPENSATORY_HOLIDAY = 'COMPENSATORY_HOLIDAY',
+  HOLIDAY = 'HOLIDAY',
+}

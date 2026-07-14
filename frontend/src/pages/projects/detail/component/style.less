@@ -1,0 +1,80 @@
+.memberItem {
+  padding: 20px 20px;
+  background: #ffff;
+}
+.memberTitle {
+  padding: 20px 20px;
+  background: rgb(68, 68, 68);
+}
+.memberTitle h2 {
+  color: #fff;
+}
+.label {
+  font-weight: 500;
+  font-size: 15px;
+  display: inline-block;
+  margin: 0;
+  margin-right: 5px;
+}
+.label::after{
+  content: ":";
+}
+.labelNotColon{
+  font-weight: 500;
+  font-size: 15px;
+  display: inline-block;
+  margin: 0;
+  margin-right: 5px;
+}
+.allocationItem {
+  margin-bottom: 20px;
+}
+
+.rowAllocation {
+  display: flex;
+  flex-direction: row;
+  // justify-content: space-between;
+  align-items: center;
+  color: #fff;
+}
+
+.itemAllocation {
+  display: flex;
+  flex-direction: column;
+  margin-left: 8px;
+}
+
+.dayAllocation {
+  text-align: center;
+}
+.itemEffort {
+  width: 30px;
+  color: #000000;
+  border: 1px solid;
+  border-radius: 3px;
+  text-align: center;
+  margin-left: 8px;
+  height: 30  px;
+  line-height: 30px;
+}
+
+.allocationItem{
+  border-bottom:1px solid #cccc ;
+  margin: 0;
+  padding: 16px 0px;
+  display: flex;
+  align-items: center;
+}
+
+.allocationItem:last-child{
+  border-bottom: none;
+  padding-bottom: 0;
+}
+.allocationItem:first-child{
+  padding-top: 0;
+}
+
+.rowDisable{
+  background-color: #efefef;
+  pointer-events: none;
+}

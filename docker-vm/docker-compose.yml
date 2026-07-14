@@ -1,0 +1,38 @@
+version: '3.9'
+
+services:
+  mysql:
+    image: mariadb:10.8.2
+    #(it is 64 mb mean 67108864 bytes)
+    command: --max_allowed_packet=500M
+    restart: always
+    ports:
+      - 33061:3306
+    volumes:
+      - ~/apps/mysql:/var/lib/mysql
+    environment:
+      - MARIADB_ROOT_PASSWORD=test
+      - MARIADB_DATABASE=lotushrm
+  cache:
+    image: redis:6.2-alpine
+    restart: always
+    ports:
+      - '6379:6379'
+    command: redis-server --save 20 1 --loglevel warning
+#    command: redis-server --save 20 1 --loglevel warning --requirepass eYVX7EwVmmxKPCDmwMtyKVge8oLd2t81
+    volumes:
+      - cache:/data
+  phpmyadmin:
+    image: phpmyadmin
+    restart: always
+    ports:
+      - 8080:80
+    environment:
+      - PMA_ARBITRARY=1
+      - PMA_HOST=mysql
+      - PMA_USER=root
+      - PMA_PASSWORD=test
+      - UPLOAD_LIMIT=200M
+volumes:
+  cache:
+    driver: local

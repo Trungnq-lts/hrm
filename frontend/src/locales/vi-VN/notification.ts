@@ -1,0 +1,20 @@
+export default {
+  'Approve leave request':'Approve ngày nghỉ',
+  'Approve ot request': 'Approve yêu cầu OT',
+  'Create job request':'Tạo mới yêu cầu tuyển dụng',
+  'Reject job request':'Từ chối yêu cầu tuyển dụng',
+  'You have been accepted to take a day off at project {projectTitle} from {startAt} to {endAt}': 'Bạn đã được chấp nhận ngày nghỉ ở dự án {projectTitle} trong ngày {startAt} đến {endAt}',
+  'You have been accepted to request ot at project {projectTitle} from {startAt} to {endAt}':'Bạn đã được chấp nhận yêu cầu OT ở dự án {projectTitle} từ {startAt} đến {endAt}',
+  '{username} created a job request {title} with level {level}':'{username} đã tạo 1 yêu cầu tuyển dụng {title} với level {level}',
+  'Your job request {title} - {level} has been rejected':'Yêu cầu tuyển dụng {title} - {level} của bạn đã bị từ chối',
+  'Close project':'Đóng dự án',
+  'Project {projectTitle} will close from {endAt}. Please add allocate for members to other projects':'Dự án "{projectTitle}" sẽ được đóng kể từ ngày {endAt}. Vui lòng thêm alocate cho thành viên vào dự án khác',
+  'Confirm request for provide ticket': 'Xác nhận yêu cầu cấp vé xe',
+  'Your request for provide ticket have been accepted at date {createdAt}': 'Yêu cầu cấp vé xe của bạn đã được xác nhận ngày {createdAt}',
+  'Reject request for provide ticket': 'Từ chối yêu cầu cấp vé xe',
+  'Your request for provide ticket at date {createdAt} has been rejected with note: {note}': 'Yêu cầu cấp vé xe của bạn ngày {createdAt} đã bị từ chối với lý do: {note}',
+  'Confirm request for return ticket': 'Xác nhận yêu cầu trả vé xe',
+  'Your request for return ticket have been accepted at date {createdAt}': 'Yêu cầu trả vé xe của bạn đã được xác nhận ngày {createdAt}',
+  'Reject request for return ticket': 'Từ chối yêu cầu trả vé xe',
+  'Your request for return ticket at date {createdAt} has been rejected with note: {note}': 'Yêu cầu trả vé xe của bạn ngày {createdAt} đã bị từ chối với lý do: {note}'
+}

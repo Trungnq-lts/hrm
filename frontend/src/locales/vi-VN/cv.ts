@@ -1,0 +1,18 @@
+export default {
+    'cv.detail.name': 'Tên Ứng Viên',
+    'cv.detail.numberphone': 'Số Điện Thoại',
+    'cv.detail.nominee': 'Vị trí ứng tuyển',
+    'cv.detail.email': 'Email',
+    'cv.detail.experience': 'Kinh nghiệm',
+    'cv.detail.status': 'Trạng thái',
+    'cv.detail.comment': 'Nhận xét',
+    'cv.detail.candidate.information': 'Thông tin Ứng Viên',
+    'cv.detail.Evaluate':'Đánh giá',
+    'cv.detail.CV': 'CV',
+    'cv.detail.technical': 'Technical',
+    'cv.detail.working': 'Working',
+    'cv.detail.learning': 'Learning',
+    'cv.detail.management': 'Management',
+    'cv.detail.coaching': 'Coaching',
+    'cv.detail.jobs': 'jobs',
+};

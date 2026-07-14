@@ -1,0 +1,22 @@
+.dotActive {
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  text-align: center;
+  background: rgb(17, 185, 25);
+  border-radius: 2px;
+}
+.dotUnactive {
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  text-align: center;
+  background: rgb(214, 214, 214);
+  border-radius: 2px;
+}
+.dotActive + .dotActive,
+.dotActive + .dotUnactive,
+.dotUnactive + .dotActive,
+.dotUnactive + .dotUnactive {
+  margin-left: 5px;
+}

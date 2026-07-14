@@ -1,0 +1,84 @@
+
+.dot{
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  text-align: center;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+.weekend{
+  background: rgb(255, 255, 255);
+}
+.allocation{
+  background: #52c41a;
+}
+.unAllocation{
+  background: #f5222d;
+}
+
+.rowAllocation {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.itemAllocation {
+  display: flex;
+  flex-direction: column;
+  margin-left: 8px;
+}
+.days{
+  width:30px;
+}
+.dayAllocation {
+  text-align: center;
+}
+.valueAllocation {
+  margin-top: 5px;
+}
+.userTitle{
+  font-size: 23px;
+  font-weight: 700;
+}
+.projectTitle {
+  font-size: 14px;
+}
+
+.memberTitle {
+  padding: 10px 10px;
+}
+
+.rowProjectAllocation{
+  margin-top:10px;
+  padding:0 10px;
+}
+
+.rowContainer {
+  margin-bottom: 10px;
+  justify-content: 'space-between';
+  flex-wrap: 'wrap';
+  align-items: 'flex-end';
+}
+
+.oneRow {
+  display: 'flex';
+  flex-wrap: 'wrap';
+  align-items: 'center';
+}
+
+.oneColumn {
+  margin: 0 5px 0 0;
+}
+
+@media screen and (max-width: 1440px) {
+      .itemAllocation {
+        display: flex;
+        flex-direction: column;
+        margin-left: 6px;
+      }
+      .days{
+        width: 30px;
+        font-size: 14px;
+      }
+}

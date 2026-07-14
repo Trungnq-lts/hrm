@@ -1,0 +1,18 @@
+export default {
+    'cv.detail.name': 'Name',
+    'cv.detail.numberphone': 'Phone',
+    'cv.detail.nominee': 'Nominee',
+    'cv.detail.email': 'Email',
+    'cv.detail.experience': 'Experience',
+    'cv.detail.status': 'Status',
+    'cv.detail.comment': 'Comment',
+    'cv.detail.candidate.information': 'Candidate Information',
+    'cv.detail.Evaluate':'Evaluate',
+    'cv.detail.CV': 'CV',
+    'cv.detail.technical': 'Technical',
+    'cv.detail.working': 'Working',
+    'cv.detail.learning': 'Learning',
+    'cv.detail.management': 'Management',
+    'cv.detail.coaching': 'Coaching',
+    'cv.detail.jobs': 'Jobs',
+};
